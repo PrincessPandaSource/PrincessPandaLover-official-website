@@ -57,7 +57,10 @@ priority: 1.0
   ]
 }
 </script>
-
+<script id="selfdelete">
+  document.getElementsByClassName("p-age")[0].innerHTML = Math.floor((new Date() - new Date("Nov 26, 2003")) / 31556952000);
+  document.getElementsByClassName("selfdelete").remove();
+</script>
 <h1 class="sr-only">❤︎PrincessPandaLover</h1>
 <section>
   <img src="/images/about-me-box-image-1.png" class="about-me-mythical" style="max-width: 661; max-height: 365;" width="661" height="365" loading="eager" fetchpriority="high" alt="Mythical, my red wolf persona, standing behind the biography box and having her hands outstretched and on the box"/>
