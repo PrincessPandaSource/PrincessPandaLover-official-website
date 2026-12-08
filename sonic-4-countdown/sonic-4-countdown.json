@@ -1,6 +1,14 @@
 { "updates": [
     {
         "date": "2026-12-08",
+        "img": "sonic-4-trailer-sneak-peek.jpg",
+        "imgAlt": "Ben Schwartz and Kristen Bell at Sonic 4 trailer showing",
+        "blurb": "Ben Schwartz and Kristen Bell, voice actors of Sonic and Amy, give sneak peek of <i>Sonic 4</i> trailer at IMAX HQ.",
+        "link": "https://www.instagram.com/p/DgsfMLOT43y/",
+        "linkLabel": "Watch here"
+    },
+    {
+        "date": "2026-12-08",
         "img": "paramount-sonic-icon.webp",
         "imgAlt": "Paramount Pictures' social media icon with Sonic theme",
         "blurb": "Paramount Pictures changes its icon on social media with <i>Sonic</i> theming.",
