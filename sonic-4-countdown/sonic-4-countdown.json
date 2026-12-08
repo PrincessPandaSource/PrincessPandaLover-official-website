@@ -1,11 +1,32 @@
 { "updates": [
     {
         "date": "2026-12-08",
-        "img": "TRAILER=TOMORROW.jpg",
+        "img": "paramount-sonic-icon.webp",
+        "imgAlt": "Paramount Pictures' social media icon with Sonic theme",
+        "blurb": "Paramount Pictures changes its icon on social media with <i>Sonic</i> theming.",
+        "link": "https://bsky.app/profile/sonicmovieupdates.bsky.social/post/3n464rqrdgs2j"
+    },
+    {
+        "date": "2026-12-08",
+        "img": "TRAILER-TOMORROW.jpg",
         "imgAlt": "Screen at end of second teaser reading \"TRAILER TOMORROW\"",
         "blurb": "Trailer is announced for tomorrow via second teaser trailer.",
         "link": "https://www.youtube.com/watch?v=A0uj9TWJxaQ",
         "linkLabel": "Watch here"
+    },
+    {
+        "date": "2026-12-06",
+        "img": "its-gonna-be-worth-it.webp",
+        "imgAlt": "Ben Schwartz's response on Instagram to fan question about trailer",
+        "blurb": "Ben Schwartz, voice actor of Sonic, answers questions about <i>Sonic</i> on Instagram.",
+        "link": "https://bsky.app/profile/sonicmovieupdates.bsky.social/post/3n3zgfs2dq22o"
+    },
+    {
+        "date": "2026-12-03",
+        "img": "walmart.jpg",
+        "imgAlt": "Walmart logo",
+        "blurb": "<i>Sonic 4</i> poster book is listed on Walmart.",
+        "link": "https://bsky.app/profile/sonicmovieupdates.bsky.social/post/3n3nid53bqc2w"
     },
     {
         "date": "2026-11-23",
