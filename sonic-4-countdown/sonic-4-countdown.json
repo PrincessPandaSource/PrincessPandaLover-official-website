@@ -1,10 +1,18 @@
 { "updates": [
     {
         "date": "2026-12-08",
+        "img": "sonic-4-metal-poster.jpg",
+        "imgAlt": "Sonic 4 poster showing Eggman surrounded by Metal Sonic and his replica army",
+        "blurb": "IT'S TIME. New <i>Sonic 4</i> poster, featuring Eggman and an army of Metal Sonics, is released.",
+        "link": "https://x.com/SonicMovie/status/2130391839547306296",
+        "linkLabel": "View here"
+    },
+    {
+        "date": "2026-12-08",
         "img": "sonic-4-trailer-sneak-peek.jpg",
-        "imgAlt": "Ben Schwartz and Kristen Bell at Sonic 4 trailer showing",
+        "imgAlt": "Ben Schwartz and Kristen Bell about to be at Sonic 4 trailer showing",
         "blurb": "Ben Schwartz and Kristen Bell, voice actors of Sonic and Amy, give sneak peek of <i>Sonic 4</i> trailer at IMAX HQ.",
-        "link": "https://www.instagram.com/p/DgsfMLOT43y/",
+        "link": "https://www.youtube.com/watch?v=BqGejcZV8Sg",
         "linkLabel": "Watch here"
     },
     {
