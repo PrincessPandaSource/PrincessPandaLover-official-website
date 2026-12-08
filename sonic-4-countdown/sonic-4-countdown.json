@@ -1,5 +1,13 @@
 { "updates": [
     {
+        "date": "2026-12-08",
+        "img": "TRAILER=TOMORROW.jpg",
+        "imgAlt": "Screen at end of second teaser reading \"TRAILER TOMORROW\"",
+        "blurb": "Trailer is announced for tomorrow via second teaser trailer.",
+        "link": "https://www.youtube.com/watch?v=A0uj9TWJxaQ",
+        "linkLabel": "Watch here"
+    },
+    {
         "date": "2026-11-23",
         "img": "insider-promo.jpg",
         "imgAlt": "Paramount Insider ad image for Sonic 4",
