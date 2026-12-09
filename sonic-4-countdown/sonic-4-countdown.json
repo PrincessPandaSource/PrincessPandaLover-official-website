@@ -1,5 +1,21 @@
 { "updates": [
     {
+        "date": "2026-12-09",
+        "img": "choo-choo.jpg",
+        "imgAlt": "Sonic 4 poster showing Sonic and friends getting chased by giant robot on a Wild West train",
+        "blurb": "New <i>Sonic 4</i> poster, featuring Sonic and co. in the Wild West, is released.",
+        "link": "https://x.com/SonicMovie/status/2130664992664158297",
+        "linkLabel": "View here"
+    },
+    {
+        "date": "2026-12-09",
+        "img": "sonic-4-trailer-thumb.jpg",
+        "imgAlt": "Sonic 4 trailer thumbnail showing Amy and future-attire Shadow",
+        "blurb": "<i>Sonic 4</i> trailer is finally released!",
+        "link": "https://www.youtube.com/watch?v=lbnbHkpQRPw",
+        "linkLabel": "Watch here"
+    },
+    {
         "date": "2026-12-08",
         "img": "sonic-4-metal-poster.jpg",
         "imgAlt": "Sonic 4 poster showing Eggman surrounded by Metal Sonic and his replica army",
