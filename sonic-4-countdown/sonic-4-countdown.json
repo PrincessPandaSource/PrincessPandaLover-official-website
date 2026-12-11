@@ -1,5 +1,12 @@
 { "updates": [
     {
+        "date": "2026-12-11",
+        "img": "choo-choo.jpg",
+        "imgAlt": "Sonic 4 poster showing Sonic and friends getting chased by giant Caterkiller on a Wild West train",
+        "blurb": "<i>Sonic 4</i> trailer reaches 161 million views in 24 hours, breaking the record for most views for video game movie trailer in 24 hours.",
+        "link": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/"
+    },
+    {
         "date": "2026-12-10",
         "img": "sonic-4-merch.webp",
         "imgAlt": "Promotional image of Sonic 4 shirt, hoodies, and water bottle",
@@ -25,7 +32,7 @@
         "img": "too-fast-4-you-art.webp",
         "imgAlt": "\"Too Fast 4 You\" art showing Sonic holding a cyan Chaos Emerald, with Shadow's reflection, to his eye",
         "blurb": "<i>Sonic 4</i> song, \"Too Fast 4 You!\" by OsamaSon, is released.",
-        "link": "https://www.youtube.com/watch?v=49It3cbpuJw",
+        "link": "https://www.youtube.com/watch?v=I-xQjS19YlA",
         "linkLabel": "Listen here"
     },
     {
@@ -53,7 +60,7 @@
     {
         "date": "2026-12-09",
         "img": "choo-choo.jpg",
-        "imgAlt": "Sonic 4 poster showing Sonic and friends getting chased by giant robot on a Wild West train",
+        "imgAlt": "Sonic 4 poster showing Sonic and friends getting chased by giant Caterkiller on a Wild West train",
         "blurb": "New <i>Sonic 4</i> poster, featuring Sonic and co. in the Wild West, is released.",
         "link": "https://x.com/SonicMovie/status/2130664992664158297",
         "linkLabel": "View here"
